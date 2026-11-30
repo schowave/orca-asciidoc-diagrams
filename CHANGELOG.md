@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.3.3
+
+- Update non-major dependencies (#23)
+- Updated dependencies: brotli 2.1.0 → 2.2.0, mermaid 12.3.0 → 12.4.0
+
 ## 1.3.2
 
 - Release notes now list the updated libraries (Mermaid, PlantUML, DOMPurify and others) by version
