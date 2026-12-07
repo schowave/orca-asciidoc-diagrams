@@ -20,7 +20,7 @@
     "check:deep": "pnpm run dead-code && pnpm run duplicates && pnpm run licenses",
     "media": "node scripts/media.mjs"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "dependencies": {
     "@asciidoctor/core": "4.3.0",
     "@plantuml/core": "1.2026.10",
