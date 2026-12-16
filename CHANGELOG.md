@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.3.4
+
+- Update non-major dependencies (#27)
+- Update pnpm to v12.29.0 (#30)
+- Update dependency typescript-eslint to v8.75.0 (#29)
+- Update pnpm to v12.26.0 (#28)
+- Update pnpm to v12.23.0 (#26)
+- Update dependency typescript-eslint to v8.74.0 (#24)
+- Updated dependencies: @asciidoctor/core 4.3.0 → 4.4.0, dompurify 3.5.0 → 3.5.1, highlight.js 11.12.0 → 11.13.0, mermaid 12.4.0 → 12.4.1
+
 ## 1.3.3
 
 - Update non-major dependencies (#23)
