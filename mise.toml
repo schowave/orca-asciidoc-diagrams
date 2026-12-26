@@ -3,7 +3,7 @@
 #   mise run check                 # fast checks: format, lint, types, TODO rule, unit tests
 #   mise run test                  # build + render the fixtures in a replica of Orca's sandboxed frame
 [tools]
-node = "26.15.0"
+node = "26.15.1"
 lefthook = "2.3.3"
 pnpm = "12.29.0"
 
