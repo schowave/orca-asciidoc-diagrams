@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.3.5
+
+- Update non-major dependencies (#33)
+- Update dependency typescript-eslint to v8.76.0 (#32)
+- Updated dependencies: dompurify 3.5.1 → 3.5.2, katex 0.19.1 → 0.19.2
+
 ## 1.3.4
 
 - Update non-major dependencies (#27)
